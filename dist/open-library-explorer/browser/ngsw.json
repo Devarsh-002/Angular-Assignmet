@@ -1,0 +1,103 @@
+{
+  "configVersion": 1,
+  "timestamp": 1755056644675,
+  "index": "/angular-assignment-Devarsh-002/index.csr.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/angular-assignment-Devarsh-002/chunk-2YT5PPYT.js",
+        "/angular-assignment-Devarsh-002/chunk-5EDTDWYC.js",
+        "/angular-assignment-Devarsh-002/chunk-5FTNMOPX.js",
+        "/angular-assignment-Devarsh-002/chunk-BEIU3I2R.js",
+        "/angular-assignment-Devarsh-002/chunk-CBNPHUPB.js",
+        "/angular-assignment-Devarsh-002/chunk-DTKTPUEY.js",
+        "/angular-assignment-Devarsh-002/chunk-FVWW5EJA.js",
+        "/angular-assignment-Devarsh-002/chunk-KS5I3NAA.js",
+        "/angular-assignment-Devarsh-002/chunk-PGJYDJZX.js",
+        "/angular-assignment-Devarsh-002/chunk-PLXEGJCL.js",
+        "/angular-assignment-Devarsh-002/chunk-V22WAEVB.js",
+        "/angular-assignment-Devarsh-002/favicon.ico",
+        "/angular-assignment-Devarsh-002/index.csr.html",
+        "/angular-assignment-Devarsh-002/index.html",
+        "/angular-assignment-Devarsh-002/main-3CEF2UVT.js",
+        "/angular-assignment-Devarsh-002/manifest.webmanifest",
+        "/angular-assignment-Devarsh-002/polyfills-B6TNHZQ6.js",
+        "/angular-assignment-Devarsh-002/styles-NBCMDYKG.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/angular-assignment-Devarsh-002/icons/icon-128x128.png",
+        "/angular-assignment-Devarsh-002/icons/icon-144x144.png",
+        "/angular-assignment-Devarsh-002/icons/icon-152x152.png",
+        "/angular-assignment-Devarsh-002/icons/icon-192x192.png",
+        "/angular-assignment-Devarsh-002/icons/icon-384x384.png",
+        "/angular-assignment-Devarsh-002/icons/icon-512x512.png",
+        "/angular-assignment-Devarsh-002/icons/icon-72x72.png",
+        "/angular-assignment-Devarsh-002/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/angular-assignment-Devarsh-002/chunk-2YT5PPYT.js": "4be78969a7974b504ce624ef916227ca1d6a4e24",
+    "/angular-assignment-Devarsh-002/chunk-5EDTDWYC.js": "bc0b27941032789ec60d34330df7430d2444205d",
+    "/angular-assignment-Devarsh-002/chunk-5FTNMOPX.js": "065e91eb52c967775babc91c0b05afd69b59d06b",
+    "/angular-assignment-Devarsh-002/chunk-BEIU3I2R.js": "bbdb9db9570b72813b47e706db53bb6a3bc6e007",
+    "/angular-assignment-Devarsh-002/chunk-CBNPHUPB.js": "249aa89d2c8db37cdde00583ea44fec597f85f27",
+    "/angular-assignment-Devarsh-002/chunk-DTKTPUEY.js": "8f25815df617a558e173bc58ee402e468b5e5456",
+    "/angular-assignment-Devarsh-002/chunk-FVWW5EJA.js": "619b792016098e3bb01bc1edf56153c760e1092d",
+    "/angular-assignment-Devarsh-002/chunk-KS5I3NAA.js": "1e4e5a2db0c0ecb7e4827f781cfc21feacb2f4d3",
+    "/angular-assignment-Devarsh-002/chunk-PGJYDJZX.js": "f6435291f55fb743a5dcdbbbc169a1434a58ccea",
+    "/angular-assignment-Devarsh-002/chunk-PLXEGJCL.js": "d2e1bf6db10718a6690c8f8e6f953fb1400c68a7",
+    "/angular-assignment-Devarsh-002/chunk-V22WAEVB.js": "abd352830ce738f508ab97dc9b983782f53a29f9",
+    "/angular-assignment-Devarsh-002/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/angular-assignment-Devarsh-002/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/angular-assignment-Devarsh-002/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/angular-assignment-Devarsh-002/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/angular-assignment-Devarsh-002/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/angular-assignment-Devarsh-002/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/angular-assignment-Devarsh-002/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/angular-assignment-Devarsh-002/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/angular-assignment-Devarsh-002/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/angular-assignment-Devarsh-002/index.csr.html": "12bf714b471ae0598480beb5ff564a6aae4ee8a5",
+    "/angular-assignment-Devarsh-002/index.html": "38c8f45dae6ea03d27404a1f88766c564c70af33",
+    "/angular-assignment-Devarsh-002/main-3CEF2UVT.js": "dfced269f17e3a9ec6280635e4353d8360e32498",
+    "/angular-assignment-Devarsh-002/manifest.webmanifest": "c78c764bf149bfbe84a03d7cde137504124fe5a2",
+    "/angular-assignment-Devarsh-002/polyfills-B6TNHZQ6.js": "bf76ac291d7f51c1139b7edcf86b359a30c08c64",
+    "/angular-assignment-Devarsh-002/styles-NBCMDYKG.css": "13bc6af40cdc40972c71b2f3f04da06e5af7b2b1"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
